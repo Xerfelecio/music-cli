@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "music-cli"
+version = "1.1.0"
+description = "Terminal music player: type a song title and it plays, with lyrics."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "Rex Joseph Felecio" }]
+keywords = ["music", "cli", "terminal", "lyrics", "yt-dlp"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio :: Players",
+]
+dependencies = [
+  "yt-dlp>=2024.1.1",
+]
+
+[project.optional-dependencies]
+vlc = ["python-vlc>=3.0.0"]
+
+[project.scripts]
+music-cli = "music_cli:main"
+
+[tool.setuptools]
+py-modules = ["music_cli"]

@@ -1,0 +1,23 @@
+# Personal settings (never publish your own music folder / volume)
+config.json
+
+# Python build / caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.spec
+*.zip
+
+# Virtual environments
+.venv/
+venv/
+
+# Bundled player (large, download separately)
+vlc/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
